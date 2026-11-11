@@ -1,0 +1,201 @@
+{
+  "model": "lstm_bs256",
+  "counts": {
+    "test": 25000,
+    "false_positives": 1702,
+    "false_negatives": 1603,
+    "rnn_miss_lstm_hit": 2829
+  },
+  "false_positives": [
+    {
+      "index": 10596,
+      "true_label": 0,
+      "true_label_ru": "отрицательный",
+      "probability_positive": 0.9985582232475281,
+      "tokens": 200,
+      "text": "the main lead kent is wonderful the cinematography and direction excellent and the script hugely entertaining and thought provoking with some nice set ups and witty dialogue the ending was a bit sudden with no conclusion given to characters and events once the finale came to its gripping end but perhaps that's what the filmmakers were going for it certainly did make the movie more unsettling i did like the fact that the main character never came to terms with his mother on screen it leaves you wondering whether or not he ever will as in real life sometimes these things are never settled this was a good choice to leave it <OOV> rather than <OOV> <OOV> it up taut and suspenseful throughout strange fruit is a hugely ambitious debut and i have high hopes for what the writer director kyle will <OOV> next he and his colleagues are a talent worth watching i hope strange fruit gets a wider relea",
+      "note": "Ошибка уверенная: вероятность далеко от порога. В отрицательном отзыве есть положительные слова. Так выглядит сарказм, пересказ чужого восторга или контраст «начало хорошее, конец нет». В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост."
+    },
+    {
+      "index": 11971,
+      "true_label": 0,
+      "true_label_ru": "отрицательный",
+      "probability_positive": 0.9979179501533508,
+      "tokens": 200,
+      "text": "roughly and brought to our screens phillip alan mrs jones vienna then in 1980 the film version hit the cinemas now when it did sadly richard beckinsale had passed away was replaced by only when i laugh actor chris i myself felt this gave the film a different feel i would have preferred if it wasn't shot as richard was a key character thats like having the <OOV> film without or <OOV> the film did have some classics moments definitely but it felt a bit de <OOV> <OOV> many parts were seen before in the tv series now if you saw the movie first rather than the series you would get a different feeling about it then the series fan saying that leonard is definitely on top form and makes the movie just like in the tv series the film has recently had a new <OOV> of life on dvd and is usually on <OOV> over a quiet weekend it is a cracking good film but for fans you may feel that <OOV> seen it simil",
+      "note": "Ошибка уверенная: вероятность далеко от порога. В отрицательном отзыве есть положительные слова. Так выглядит сарказм, пересказ чужого восторга или контраст «начало хорошее, конец нет». В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост."
+    },
+    {
+      "index": 7874,
+      "true_label": 0,
+      "true_label_ru": "отрицательный",
+      "probability_positive": 0.9971368312835693,
+      "tokens": 82,
+      "text": "this movie was pure genius john waters is brilliant it is hilarious and i am not sick of it even after seeing it about 20 times since i bought it a few months ago the acting is great although <OOV> lake could have been better and johnny <OOV> is magnificent he is such a beautiful man and a very talented actor and seeing most of <OOV> movies this is probably my favorite i give it 9 5 10 rent it today",
+      "note": "Ошибка уверенная: вероятность далеко от порога. В отрицательном отзыве есть положительные слова. Так выглядит сарказм, пересказ чужого восторга или контраст «начало хорошее, конец нет». В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга."
+    },
+    {
+      "index": 11913,
+      "true_label": 0,
+      "true_label_ru": "отрицательный",
+      "probability_positive": 0.5000070333480835,
+      "tokens": 153,
+      "text": "i didn't like watching <OOV> compared to other star <OOV> even enterprise but i didn't like <OOV> 5 and now i know why they are the same show i just read the old news that paramount stole the idea from the creator of <OOV> 5 but they chose not to sue for a reason i don't know or care but seeing as a star trek series is based off another even <OOV> show is just to much to bare now i will <OOV> anyone who even mentions the <OOV> when talking about the series original <OOV> and voyager are my favorites in that order before i didn't understand why everyone thinks <OOV> is great and i didn't but know i know it's also because the captain has a real anger problem and i hate people that act cool but freak out out of no where and he seems to on every episode",
+      "note": "Вероятность рядом с порогом 0.5, решение неустойчивое. В отрицательном отзыве есть положительные слова. Так выглядит сарказм, пересказ чужого восторга или контраст «начало хорошее, конец нет». В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга."
+    },
+    {
+      "index": 8212,
+      "true_label": 0,
+      "true_label_ru": "отрицательный",
+      "probability_positive": 0.5004044771194458,
+      "tokens": 135,
+      "text": "my <OOV> childhood memories have kept the echo of the cult <OOV> of in the french 60's so i was eager to see the big screen adaptation i should have kept my money and gone for a <OOV> in the <OOV> the idea of the scenario is still very apt and interesting the of le <OOV> but the adaptation is ridiculous the dialogues hesitate <OOV> between french irony and serious american business without achieving neither but not without sounding <OOV> acting leaves somehow to be desired and special effects are <OOV> compared to what one could expect low budget what is left of all that not much outside a few good shots of paris which is seldom a disappointment was worth more than that",
+      "note": "Вероятность рядом с порогом 0.5, решение неустойчивое. В отрицательном отзыве есть положительные слова. Так выглядит сарказм, пересказ чужого восторга или контраст «начало хорошее, конец нет». В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга."
+    },
+    {
+      "index": 2221,
+      "true_label": 0,
+      "true_label_ru": "отрицательный",
+      "probability_positive": 0.9948916435241699,
+      "tokens": 200,
+      "text": "you keep in mind that the production of this movie was a <OOV> <OOV> and not intended as a serious release it is actually surprising how not absolutely horrible it is i even liked the theme music and if ever a flick cried out for a treatment by joel or mike and the mst3k <OOV> this is it watch this with a bunch of smart ass wise <OOV> and you're in for a good time have a <OOV> <OOV> up some large <OOV> and enjoy of course <OOV> a copy requires buying a <OOV> or <OOV> it as but if you're here on the imdb then you're most likely <OOV> enough to do so good luck and look for my favorite part where dr doom informs the <OOV> that they have 12 hours to <OOV> with his wishes and he actually gestures the number 12 with his finger while doing so it's like evil <OOV> street <OOV> boy and of course mrs storm <OOV> just look at you the four is just so heartwarming you'll laugh you'll cry so if you lo",
+      "note": "Ошибка уверенная: вероятность далеко от порога. В отрицательном отзыве есть положительные слова. Так выглядит сарказм, пересказ чужого восторга или контраст «начало хорошее, конец нет». В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост."
+    }
+  ],
+  "false_negatives": [
+    {
+      "index": 10184,
+      "true_label": 1,
+      "true_label_ru": "положительный",
+      "probability_positive": 0.005584674421697855,
+      "tokens": 159,
+      "text": "the curse of monkey island released <OOV> 6 years after the success of monkey island 2 you would think with monkey island <OOV> <OOV> ending that it would finish monkey island once and for all but it all turned out to be a trick to lure into <OOV> but enough about that the whole <OOV> of this is that monkey island has returned and the voices are just <OOV> if were to make a movie cartoon of monkey island this would probably be what it would look like and sound like it's plot is real good and everything about it is just awesome if you haven't heard about the monkey island series buy the monkey island <OOV> or the monkey island <OOV> pack and play through all the games starting with the secret of monkey island then monkey island 2 and the curse of monkey island monkey island 4 was real good but this one tops them all",
+      "note": "Ошибка уверенная: вероятность далеко от порога. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга."
+    },
+    {
+      "index": 12612,
+      "true_label": 1,
+      "true_label_ru": "положительный",
+      "probability_positive": 0.006169409956783056,
+      "tokens": 127,
+      "text": "black <OOV> can't be there's a documentary dark end of the street about s f street <OOV> and b t abuse not bad quite heavy in wasted there's this stuff that looks like coke but should be something else no big deal black <OOV> can't be there's a documentary dark end of the street about s f street <OOV> and b t abuse not bad quite heavy in wasted there's this stuff that looks like coke but should be something else no big deal black <OOV> can't be there's a documentary dark end of the street about s f street <OOV> and b t abuse not bad quite heavy in wasted there's this stuff that looks like coke but should be something else no big deal",
+      "note": "Ошибка уверенная: вероятность далеко от порога. В положительном отзыве есть отрицательная лексика: оговорка, сравнение с плохим фильмом или мрачный сюжет, который модель принимает за оценку. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга."
+    },
+    {
+      "index": 22250,
+      "true_label": 1,
+      "true_label_ru": "положительный",
+      "probability_positive": 0.006283794529736042,
+      "tokens": 178,
+      "text": "my sisters and my cousin female forced me to see this chick movie its not the kind of movie i would prefer to see but it really wasn't that bad i wouldn't want to see this movie but after watching it i couldn't say it was bad just not my kind of film it was very accurate in acting out what woman really talk about and do in certain situations as a guy i wasn't too amused by the jokes but man the women sure were they related to the movie and yeah it was funny to see themselves on the big screen oh em gee i do that to haha i've never seen the original nor would i care to if you are a girl this is a must see but maybe girls would say this movie sucked probably i don't see a 13 year old going wow i remember going threw that when i was 30 no man would have this in there collection but i can't say it was horrible so <OOV>",
+      "note": "Ошибка уверенная: вероятность далеко от порога. В положительном отзыве есть отрицательная лексика: оговорка, сравнение с плохим фильмом или мрачный сюжет, который модель принимает за оценку. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост."
+    },
+    {
+      "index": 19219,
+      "true_label": 1,
+      "true_label_ru": "положительный",
+      "probability_positive": 0.4995057284832001,
+      "tokens": 200,
+      "text": "in a godzilla suit running rampant across an entire model of mark <OOV> barely recognizable as rather unhinged pops 's <OOV> <OOV> being chased by deranged <OOV> <OOV> wishing to perform first aid george a victim of toxic <OOV> bruce <OOV> nutty uncle <OOV> increasing insanity every time he tries to better his chances to win 1 million dollars from a radio show and the wonderful <OOV> bird as <OOV> grandma who actually bills the group after a meal jeremy <OOV> as you guessed it a <OOV> jerk who associates with teddy and causes trouble for <OOV> and his <OOV> the <OOV> <OOV> foster as cookie girl who attempts to make out with <OOV> while he <OOV> a <OOV> with his father and the one and only william <OOV> as old man who will not reward his son and <OOV> an inheritance if they lose the <OOV> boat race <OOV> moore is cute but this is <OOV> vehicle though <OOV> and <OOV> steal most of the scen",
+      "note": "Вероятность рядом с порогом 0.5, решение неустойчивое. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост."
+    },
+    {
+      "index": 9667,
+      "true_label": 1,
+      "true_label_ru": "положительный",
+      "probability_positive": 0.49885043501853943,
+      "tokens": 191,
+      "text": "i saw this movie when it first came out patty didn't want to be separated from her siblings however the juvenile justice system don't care when patty looked at the case file the judge sent her to a juvenile <OOV> facility he claimed she <OOV> the rules of <OOV> by looking at private files she just wanted her family together i couldn't blame her the parents were not even fit parents one of the smaller children had to have a <OOV> the father stopped and let them off he drove off him and left the children stranded at the service station patty had to take authority to protect them since she was the oldest they were placed in foster homes the good part is that the social worker got them back as a family the head social worker kept telling him to butt out and not <OOV> he was power crazy he was the one who had patty placed in the juvenile facility why didn't they go after the father who was re",
+      "note": "Вероятность рядом с порогом 0.5, решение неустойчивое. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост."
+    },
+    {
+      "index": 10775,
+      "true_label": 1,
+      "true_label_ru": "положительный",
+      "probability_positive": 0.006696335040032864,
+      "tokens": 200,
+      "text": "his performance doesn't imitate the quiet stoic <OOV> of the original movie all i can say is blame because is the one who both in the moon novel and now the miniseries turned <OOV> from socially inept awkward but natural leader into some <OOV> character whose lines are just dull and whose character motivations are only clear if you've seen them portrayed far more adequately in the sequel still it's the cast that <OOV> in moon to the degree that i left the miniseries with that same feeling of melancholy i felt watching the original <OOV> <OOV> this time because i realized it's probably the last time we'll see these characters appear on screen for a long long time to come and quite honestly this cast could have done so well in a well <OOV> full blown network tv series all in all aside from wasted opportunities with the cast the biggest travesty is that the original <OOV> <OOV> novel contai",
+      "note": "Ошибка уверенная: вероятность далеко от порога. В положительном отзыве есть отрицательная лексика: оговорка, сравнение с плохим фильмом или мрачный сюжет, который модель принимает за оценку. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост."
+    }
+  ],
+  "rnn_miss_lstm_hit": [
+    {
+      "index": 4373,
+      "true_label": 1,
+      "true_label_ru": "положительный",
+      "probability_positive": 0.768807053565979,
+      "tokens": 200,
+      "text": "film itself overall is to use the phrase everyone else does and it's very reminiscent of films like life of brian appearances from <OOV> and edward were welcome but <OOV> <OOV> line hello <OOV> <OOV> me up more than anything said by them <OOV> probably my favourite <OOV> character after <OOV> and edward it's got quite a poignant ending with one of the main character being killed off and i can only hope this is not the last on screen <OOV> venture with <OOV> mentioning the possibility of another series or film i'm now very excited this is a film i will see again partly because the <OOV> died towards the end leaving out 10 minutes or so of the film but mainly because it's inventive and hilarious i'm not really bothered if it's not as good as the tv series because i loved it one thing though if you've never seen the league you'll still love it but dave knows what you'll think about the peop",
+      "note": "LSTM отвечает верно с вероятностью 0.77, SimpleRNN — 0.00. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост.",
+      "probabilities": {
+        "simple_rnn": 0.003305834485217929,
+        "lstm": 0.768807053565979
+      }
+    },
+    {
+      "index": 10700,
+      "true_label": 0,
+      "true_label_ru": "отрицательный",
+      "probability_positive": 0.2645898163318634,
+      "tokens": 82,
+      "text": "this movie is one big stereotype the acting except <OOV> harrison is awful and the horrid script only make things worse i must agree with another review that the local characters sound ridiculous as a matter of fact so do the <OOV> characters 3 stars out of 10 for 1 <OOV> 2 harrison 3 surf scenes 1 2 out of watch <OOV> summer and or beyond paradise for hawaii done right especially <OOV> which i found to be entertaining and brilliant",
+      "note": "LSTM отвечает верно с вероятностью 0.26, SimpleRNN — 0.99. В отрицательном отзыве есть положительные слова. Так выглядит сарказм, пересказ чужого восторга или контраст «начало хорошее, конец нет».",
+      "probabilities": {
+        "simple_rnn": 0.9945065379142761,
+        "lstm": 0.2645898163318634
+      }
+    },
+    {
+      "index": 3183,
+      "true_label": 0,
+      "true_label_ru": "отрицательный",
+      "probability_positive": 0.29562076926231384,
+      "tokens": 200,
+      "text": "on us and goodbye norma jean the <OOV> <OOV> horror is a <OOV> to say the least <OOV> the fact that <OOV> <OOV> is extremely long and narrow larry filmed this <OOV> on a wide and round california lake early on the film boasts some dazzling for the budget underwater photography and creates some atmosphere in spite of itself then it <OOV> into <OOV> dialogue <OOV> by no name actors with <OOV> scottish accents not to mention a soundtrack that will do nothing for the much <OOV> <OOV> at one point <OOV> sing you take the high road i'll take the low road just to throw in one more scottish cliche if scottish people ever decide to jump on the political correctness <OOV> they'll sue larry <OOV> over this film his <OOV> notwithstanding the monster looks like a giant <OOV> <OOV> puppet and it makes the dragon in cecil look terrifying by comparison in one unforgettable scene takes to land and to <OO",
+      "note": "LSTM отвечает верно с вероятностью 0.30, SimpleRNN — 0.99. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост.",
+      "probabilities": {
+        "simple_rnn": 0.9927190542221069,
+        "lstm": 0.29562076926231384
+      }
+    },
+    {
+      "index": 13141,
+      "true_label": 1,
+      "true_label_ru": "положительный",
+      "probability_positive": 0.8844010829925537,
+      "tokens": 195,
+      "text": "and there are not many in cinema history <OOV> seems to be a bit of a hope hope in mankind and in life but to say only that may be naive <OOV> could find the right way to tell the story of that <OOV> judge and the but wise model perhaps that old and disappointing love affair will not be repeated there's the new couple with the young judge after the accident but what to say about this master of the camera you can't miss a second of the movie because you have to watch every and each one of those faces <OOV> loved human beings and that is quite evident in the way the camera treats the actors ms <OOV> and mr are perfect it's not only this movie but the downbeat <OOV> shall not kill and a story about love that may you think about contemporary cinema as a way of expressing an <OOV> point of view pity american public the average one could not see these films at least they are not in the <OOV> <",
+      "note": "Обе сети уверены и смотрят в разные стороны: SimpleRNN 0.01, LSTM 0.88. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост.",
+      "probabilities": {
+        "simple_rnn": 0.008464467711746693,
+        "lstm": 0.8844010829925537
+      }
+    },
+    {
+      "index": 6401,
+      "true_label": 0,
+      "true_label_ru": "отрицательный",
+      "probability_positive": 0.18949519097805023,
+      "tokens": 200,
+      "text": "explanation that they were not on the list of those to be killed as though every other innocent <OOV> he shot was i have always used independence day as the hallmark of a truly awful film us president jet plane and beats off aliens ha ha and this effort runs it close for such an implausible film angels and demons contains a remarkable number of predictable incidents who didn't laugh <OOV> when the assassin went to get his reward in the <OOV> i felt like shouting you are going to be blown up who didn't know that the heroine was going to find a body in the lab who didn't spot the baddie technically also the film was awful the dialogue was more often <OOV> than clear while the races across rome to the next church were accompanied by <OOV> music moreover many scenes looked like mud the one redeeming feature was the shots of rome and what looked like the <OOV> an achievement because i am sure",
+      "note": "LSTM отвечает верно с вероятностью 0.19, SimpleRNN — 0.99. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост.",
+      "probabilities": {
+        "simple_rnn": 0.9913669228553772,
+        "lstm": 0.18949519097805023
+      }
+    },
+    {
+      "index": 23457,
+      "true_label": 0,
+      "true_label_ru": "отрицательный",
+      "probability_positive": 0.11275468021631241,
+      "tokens": 102,
+      "text": "very simply they are all the <OOV> episodes and not the original uncut <OOV> nbc episodes it is not the complete first season all <OOV> are edited to <OOV> to 21 00 for <OOV> meaning jokes are cut an extra commercial fade is included all of the harvey <OOV> <OOV> are not here very poorly done shame on a series i've been waiting for if you're a true die hard mama fan don't buy this and go to http com web main help <OOV> service and send them comments on why we're unhappy on this butcher job to a classic sitcom",
+      "note": "Обе сети уверены и смотрят в разные стороны: SimpleRNN 0.99, LSTM 0.11. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга.",
+      "probabilities": {
+        "simple_rnn": 0.9902987480163574,
+        "lstm": 0.11275468021631241
+      }
+    }
+  ]
+}

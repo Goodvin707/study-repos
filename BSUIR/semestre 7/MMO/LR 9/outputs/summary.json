@@ -1,0 +1,1163 @@
+{
+  "seed": 42,
+  "num_words": 10000,
+  "best_model": "lstm_bs256",
+  "best_model_path": "models/best.keras",
+  "total_seconds": 996.03,
+  "versions": {
+    "python": "3.12.3",
+    "tensorflow": "2.21.0",
+    "keras": "3.15.1",
+    "numpy": "2.5.4"
+  },
+  "data": {
+    "num_words": 10000,
+    "train": {
+      "count": 20000,
+      "positive": 10001,
+      "positive_rate": 0.50005
+    },
+    "val": {
+      "count": 5000,
+      "positive": 2499,
+      "positive_rate": 0.4998
+    },
+    "test": {
+      "count": 25000,
+      "positive": 12500,
+      "positive_rate": 0.5
+    },
+    "lengths": {
+      "min": 7,
+      "median": 176.0,
+      "mean": 234.75892,
+      "p90": 457.0,
+      "max": 2494,
+      "share_longer_than_80": 0.9203,
+      "share_longer_than_200": 0.4189,
+      "share_longer_than_400": 0.13336
+    },
+    "total_reviews": 50000
+  },
+  "sample_review": "it seems that the intention of the film was to show the aggressive <OOV> like character of russians or at least of those russians able to travel outside their big country that it is too easy to rob a bank in england and that british police is so <OOV> that it cannot find the person who robbed the bank even when these subjects are leaving the country by air in addition nicole kidman and the supposed russian colleagues spoke",
+  "experiments": [
+    {
+      "name": "simple_rnn",
+      "arch": "rnn",
+      "params": {
+        "name": "simple_rnn",
+        "arch": "rnn",
+        "maxlen": 200,
+        "emb_dim": 64,
+        "units": 64,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 128,
+        "epochs": 5,
+        "recurrent_initializer": "orthogonal",
+        "bidirectional": false
+      },
+      "trainable_params": 648321,
+      "seconds": 36.83,
+      "history": {
+        "accuracy": [
+          0.6158000230789185,
+          0.7475500106811523,
+          0.8600000143051147,
+          0.9101999998092651,
+          0.9532999992370605
+        ],
+        "loss": [
+          0.6358317136764526,
+          0.5305893421173096,
+          0.3311283588409424,
+          0.2263854444026947,
+          0.13188304007053375
+        ],
+        "val_accuracy": [
+          0.6650000214576721,
+          0.7680000066757202,
+          0.7771999835968018,
+          0.8068000078201294,
+          0.8014000058174133
+        ],
+        "val_loss": [
+          0.6181380152702332,
+          0.47963252663612366,
+          0.4628375470638275,
+          0.45309188961982727,
+          0.5226234197616577
+        ]
+      },
+      "best_epoch": 4,
+      "best_val_accuracy": 0.8068000078201294,
+      "test": {
+        "loss": 0.4738588398889848,
+        "accuracy": 0.79884,
+        "precision": 0.7944816712652739,
+        "recall": 0.80624,
+        "f1": 0.8003176493944808,
+        "roc_auc": 0.8736774272,
+        "confusion_matrix": [
+          [
+            9893,
+            2607
+          ],
+          [
+            2422,
+            10078
+          ]
+        ]
+      },
+      "finished_at": "2026-11-02T22:29:55.512670+00:00"
+    },
+    {
+      "name": "lstm",
+      "arch": "lstm",
+      "params": {
+        "name": "lstm",
+        "arch": "lstm",
+        "maxlen": 200,
+        "emb_dim": 64,
+        "units": 64,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 128,
+        "epochs": 5,
+        "recurrent_initializer": "orthogonal",
+        "bidirectional": false
+      },
+      "trainable_params": 673089,
+      "seconds": 78.33,
+      "history": {
+        "accuracy": [
+          0.7785999774932861,
+          0.8906499743461609,
+          0.9160500168800354,
+          0.9301000237464905,
+          0.9382500052452087
+        ],
+        "loss": [
+          0.4548533260822296,
+          0.2780764400959015,
+          0.2259034961462021,
+          0.18976537883281708,
+          0.16915246844291687
+        ],
+        "val_accuracy": [
+          0.8708000183105469,
+          0.876800000667572,
+          0.8759999871253967,
+          0.8794000148773193,
+          0.8704000115394592
+        ],
+        "val_loss": [
+          0.3097856044769287,
+          0.30182912945747375,
+          0.3069829046726227,
+          0.29965639114379883,
+          0.3217593729496002
+        ]
+      },
+      "best_epoch": 4,
+      "best_val_accuracy": 0.8794000148773193,
+      "test": {
+        "loss": 0.33685262209816136,
+        "accuracy": 0.85884,
+        "precision": 0.8787469391201553,
+        "recall": 0.83256,
+        "f1": 0.85503019348478,
+        "roc_auc": 0.9346099264000001,
+        "confusion_matrix": [
+          [
+            11064,
+            1436
+          ],
+          [
+            2093,
+            10407
+          ]
+        ]
+      },
+      "finished_at": "2026-11-02T22:31:18.859763+00:00"
+    },
+    {
+      "name": "gru",
+      "arch": "gru",
+      "params": {
+        "name": "gru",
+        "arch": "gru",
+        "maxlen": 200,
+        "emb_dim": 64,
+        "units": 64,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 128,
+        "epochs": 5,
+        "recurrent_initializer": "orthogonal",
+        "bidirectional": false
+      },
+      "trainable_params": 665025,
+      "seconds": 89.86,
+      "history": {
+        "accuracy": [
+          0.7366499900817871,
+          0.8886500000953674,
+          0.9169999957084656,
+          0.9274500012397766,
+          0.9325000047683716
+        ],
+        "loss": [
+          0.49623462557792664,
+          0.27240118384361267,
+          0.21759366989135742,
+          0.19236862659454346,
+          0.17957991361618042
+        ],
+        "val_accuracy": [
+          0.857200026512146,
+          0.883400022983551,
+          0.8672000169754028,
+          0.8853999972343445,
+          0.8676000237464905
+        ],
+        "val_loss": [
+          0.3412686884403229,
+          0.28786197304725647,
+          0.3378087282180786,
+          0.32242441177368164,
+          0.3271736204624176
+        ]
+      },
+      "best_epoch": 4,
+      "best_val_accuracy": 0.8853999972343445,
+      "test": {
+        "loss": 0.368693434848943,
+        "accuracy": 0.86368,
+        "precision": 0.8624621272524319,
+        "recall": 0.86536,
+        "f1": 0.8639086334957272,
+        "roc_auc": 0.9384481280000001,
+        "confusion_matrix": [
+          [
+            10775,
+            1725
+          ],
+          [
+            1683,
+            10817
+          ]
+        ]
+      },
+      "finished_at": "2026-11-02T22:32:53.153861+00:00"
+    },
+    {
+      "name": "simple_rnn_len80",
+      "arch": "rnn",
+      "params": {
+        "name": "simple_rnn_len80",
+        "arch": "rnn",
+        "maxlen": 80,
+        "emb_dim": 64,
+        "units": 64,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 128,
+        "epochs": 5,
+        "recurrent_initializer": "orthogonal",
+        "bidirectional": false
+      },
+      "trainable_params": 648321,
+      "seconds": 17.75,
+      "history": {
+        "accuracy": [
+          0.5873000025749207,
+          0.826200008392334,
+          0.8913000226020813,
+          0.9239500164985657,
+          0.946399986743927
+        ],
+        "loss": [
+          0.6554855704307556,
+          0.3974209129810333,
+          0.27903661131858826,
+          0.2041216641664505,
+          0.14693105220794678
+        ],
+        "val_accuracy": [
+          0.7821999788284302,
+          0.8118000030517578,
+          0.8226000070571899,
+          0.8068000078201294,
+          0.824400007724762
+        ],
+        "val_loss": [
+          0.476533442735672,
+          0.41173529624938965,
+          0.47132885456085205,
+          0.6368571519851685,
+          0.5165879130363464
+        ]
+      },
+      "best_epoch": 5,
+      "best_val_accuracy": 0.824400007724762,
+      "test": {
+        "loss": 0.5386476864037681,
+        "accuracy": 0.818,
+        "precision": 0.8073770491803278,
+        "recall": 0.83528,
+        "f1": 0.8210915382195659,
+        "roc_auc": 0.8901581024000002,
+        "confusion_matrix": [
+          [
+            10009,
+            2491
+          ],
+          [
+            2059,
+            10441
+          ]
+        ]
+      },
+      "finished_at": "2026-11-02T22:33:12.772620+00:00"
+    },
+    {
+      "name": "lstm_len80",
+      "arch": "lstm",
+      "params": {
+        "name": "lstm_len80",
+        "arch": "lstm",
+        "maxlen": 80,
+        "emb_dim": 64,
+        "units": 64,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 128,
+        "epochs": 5,
+        "recurrent_initializer": "orthogonal",
+        "bidirectional": false
+      },
+      "trainable_params": 673089,
+      "seconds": 33.67,
+      "history": {
+        "accuracy": [
+          0.7481499910354614,
+          0.8700500130653381,
+          0.8958500027656555,
+          0.9105499982833862,
+          0.9156000018119812
+        ],
+        "loss": [
+          0.502052903175354,
+          0.31702739000320435,
+          0.2682553827762604,
+          0.2352779507637024,
+          0.22211912274360657
+        ],
+        "val_accuracy": [
+          0.8271999955177307,
+          0.8406000137329102,
+          0.8360000252723694,
+          0.8324000239372253,
+          0.8299999833106995
+        ],
+        "val_loss": [
+          0.38678091764450073,
+          0.3714546859264374,
+          0.38817647099494934,
+          0.4018118381500244,
+          0.39020270109176636
+        ]
+      },
+      "best_epoch": 2,
+      "best_val_accuracy": 0.8406000137329102,
+      "test": {
+        "loss": 0.3886204273021035,
+        "accuracy": 0.83416,
+        "precision": 0.8401465798045603,
+        "recall": 0.82536,
+        "f1": 0.8326876513317192,
+        "roc_auc": 0.9149210784,
+        "confusion_matrix": [
+          [
+            10537,
+            1963
+          ],
+          [
+            2183,
+            10317
+          ]
+        ]
+      },
+      "finished_at": "2026-11-02T22:33:49.229855+00:00"
+    },
+    {
+      "name": "simple_rnn_len400",
+      "arch": "rnn",
+      "params": {
+        "name": "simple_rnn_len400",
+        "arch": "rnn",
+        "maxlen": 400,
+        "emb_dim": 64,
+        "units": 64,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 128,
+        "epochs": 5,
+        "recurrent_initializer": "orthogonal",
+        "bidirectional": false
+      },
+      "trainable_params": 648321,
+      "seconds": 73.85,
+      "history": {
+        "accuracy": [
+          0.5672000050544739,
+          0.7245500087738037,
+          0.8230000138282776,
+          0.8690999746322632,
+          0.8959000110626221
+        ],
+        "loss": [
+          0.6725725531578064,
+          0.5581814646720886,
+          0.4067605435848236,
+          0.31229230761528015,
+          0.2529942989349365
+        ],
+        "val_accuracy": [
+          0.7311999797821045,
+          0.8037999868392944,
+          0.8539999723434448,
+          0.8149999976158142,
+          0.8398000001907349
+        ],
+        "val_loss": [
+          0.5525211095809937,
+          0.4492928087711334,
+          0.37071868777275085,
+          0.4409868121147156,
+          0.4374519884586334
+        ]
+      },
+      "best_epoch": 3,
+      "best_val_accuracy": 0.8539999723434448,
+      "test": {
+        "loss": 0.3900515130710881,
+        "accuracy": 0.84256,
+        "precision": 0.8405439796405281,
+        "recall": 0.84552,
+        "f1": 0.8430246470447476,
+        "roc_auc": 0.9068455552000001,
+        "confusion_matrix": [
+          [
+            10495,
+            2005
+          ],
+          [
+            1931,
+            10569
+          ]
+        ]
+      },
+      "finished_at": "2026-11-02T22:35:07.717283+00:00"
+    },
+    {
+      "name": "lstm_len400",
+      "arch": "lstm",
+      "params": {
+        "name": "lstm_len400",
+        "arch": "lstm",
+        "maxlen": 400,
+        "emb_dim": 64,
+        "units": 64,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 128,
+        "epochs": 5,
+        "recurrent_initializer": "orthogonal",
+        "bidirectional": false
+      },
+      "trainable_params": 673089,
+      "seconds": 173.88,
+      "history": {
+        "accuracy": [
+          0.7786499857902527,
+          0.8937000036239624,
+          0.907800018787384,
+          0.9276999831199646,
+          0.9368500113487244
+        ],
+        "loss": [
+          0.44811031222343445,
+          0.27590951323509216,
+          0.24276667833328247,
+          0.20010001957416534,
+          0.17573121190071106
+        ],
+        "val_accuracy": [
+          0.8623999953269958,
+          0.8220000267028809,
+          0.850600004196167,
+          0.8804000020027161,
+          0.8704000115394592
+        ],
+        "val_loss": [
+          0.35068824887275696,
+          0.40622207522392273,
+          0.34311339259147644,
+          0.3070822060108185,
+          0.33053356409072876
+        ]
+      },
+      "best_epoch": 4,
+      "best_val_accuracy": 0.8804000020027161,
+      "test": {
+        "loss": 0.3400147560744942,
+        "accuracy": 0.87008,
+        "precision": 0.8930999320190347,
+        "recall": 0.8408,
+        "f1": 0.8661611999340696,
+        "roc_auc": 0.9413686368,
+        "confusion_matrix": [
+          [
+            11242,
+            1258
+          ],
+          [
+            1990,
+            10510
+          ]
+        ]
+      },
+      "finished_at": "2026-11-02T22:38:11.248213+00:00"
+    },
+    {
+      "name": "lstm_emb16",
+      "arch": "lstm",
+      "params": {
+        "name": "lstm_emb16",
+        "arch": "lstm",
+        "maxlen": 200,
+        "emb_dim": 16,
+        "units": 64,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 128,
+        "epochs": 5,
+        "recurrent_initializer": "orthogonal",
+        "bidirectional": false
+      },
+      "trainable_params": 180801,
+      "seconds": 70.56,
+      "history": {
+        "accuracy": [
+          0.6119499802589417,
+          0.8703500032424927,
+          0.9138000011444092,
+          0.9301999807357788,
+          0.9365500211715698
+        ],
+        "loss": [
+          0.628727912902832,
+          0.3156956732273102,
+          0.23399785161018372,
+          0.19462467730045319,
+          0.17906151711940765
+        ],
+        "val_accuracy": [
+          0.8371999859809875,
+          0.8763999938964844,
+          0.8855999708175659,
+          0.8835999965667725,
+          0.876800000667572
+        ],
+        "val_loss": [
+          0.3767622411251068,
+          0.31356871128082275,
+          0.2872210443019867,
+          0.3091064393520355,
+          0.30677980184555054
+        ]
+      },
+      "best_epoch": 3,
+      "best_val_accuracy": 0.8855999708175659,
+      "test": {
+        "loss": 0.31310174881943736,
+        "accuracy": 0.8666,
+        "precision": 0.8896352350990562,
+        "recall": 0.83704,
+        "f1": 0.8625365813445447,
+        "roc_auc": 0.9425730079999999,
+        "confusion_matrix": [
+          [
+            11202,
+            1298
+          ],
+          [
+            2037,
+            10463
+          ]
+        ]
+      },
+      "finished_at": "2026-11-02T22:39:26.679137+00:00"
+    },
+    {
+      "name": "lstm_emb128",
+      "arch": "lstm",
+      "params": {
+        "name": "lstm_emb128",
+        "arch": "lstm",
+        "maxlen": 200,
+        "emb_dim": 128,
+        "units": 64,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 128,
+        "epochs": 5,
+        "recurrent_initializer": "orthogonal",
+        "bidirectional": false
+      },
+      "trainable_params": 1329473,
+      "seconds": 105.58,
+      "history": {
+        "accuracy": [
+          0.7882500290870667,
+          0.901199996471405,
+          0.925849974155426,
+          0.9362000226974487,
+          0.9455999732017517
+        ],
+        "loss": [
+          0.438992440700531,
+          0.25355395674705505,
+          0.20362047851085663,
+          0.17468419671058655,
+          0.15079481899738312
+        ],
+        "val_accuracy": [
+          0.8619999885559082,
+          0.8781999945640564,
+          0.8664000034332275,
+          0.8791999816894531,
+          0.8748000264167786
+        ],
+        "val_loss": [
+          0.3268602192401886,
+          0.2971971333026886,
+          0.31293588876724243,
+          0.3125034272670746,
+          0.3257848024368286
+        ]
+      },
+      "best_epoch": 4,
+      "best_val_accuracy": 0.8791999816894531,
+      "test": {
+        "loss": 0.3425900916239596,
+        "accuracy": 0.86396,
+        "precision": 0.8545709609539397,
+        "recall": 0.8772,
+        "f1": 0.8657376337294225,
+        "roc_auc": 0.9341330592000001,
+        "confusion_matrix": [
+          [
+            10634,
+            1866
+          ],
+          [
+            1535,
+            10965
+          ]
+        ]
+      },
+      "finished_at": "2026-11-02T22:41:18.460661+00:00"
+    },
+    {
+      "name": "lstm_lr_1e4",
+      "arch": "lstm",
+      "params": {
+        "name": "lstm_lr_1e4",
+        "arch": "lstm",
+        "maxlen": 200,
+        "emb_dim": 64,
+        "units": 64,
+        "dropout": 0.3,
+        "learning_rate": 0.0001,
+        "batch_size": 128,
+        "epochs": 5,
+        "recurrent_initializer": "orthogonal",
+        "bidirectional": false
+      },
+      "trainable_params": 673089,
+      "seconds": 81.96,
+      "history": {
+        "accuracy": [
+          0.5734000205993652,
+          0.7605999708175659,
+          0.8571500182151794,
+          0.8888000249862671,
+          0.9050999879837036
+        ],
+        "loss": [
+          0.6906631588935852,
+          0.527028501033783,
+          0.3706783950328827,
+          0.30196326971054077,
+          0.26409950852394104
+        ],
+        "val_accuracy": [
+          0.70660001039505,
+          0.8396000266075134,
+          0.8679999709129333,
+          0.8759999871253967,
+          0.8817999958992004
+        ],
+        "val_loss": [
+          0.6806632876396179,
+          0.4332005977630615,
+          0.3478320240974426,
+          0.3107137978076935,
+          0.3099677264690399
+        ]
+      },
+      "best_epoch": 5,
+      "best_val_accuracy": 0.8817999958992004,
+      "test": {
+        "loss": 0.3263126546527818,
+        "accuracy": 0.87264,
+        "precision": 0.8868770764119601,
+        "recall": 0.85424,
+        "f1": 0.8702526487367563,
+        "roc_auc": 0.9442948031999999,
+        "confusion_matrix": [
+          [
+            11138,
+            1362
+          ],
+          [
+            1822,
+            10678
+          ]
+        ]
+      },
+      "finished_at": "2026-11-02T22:42:45.601030+00:00"
+    },
+    {
+      "name": "lstm_bs64",
+      "arch": "lstm",
+      "params": {
+        "name": "lstm_bs64",
+        "arch": "lstm",
+        "maxlen": 200,
+        "emb_dim": 64,
+        "units": 64,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 64,
+        "epochs": 5,
+        "recurrent_initializer": "orthogonal",
+        "bidirectional": false
+      },
+      "trainable_params": 673089,
+      "seconds": 108.54,
+      "history": {
+        "accuracy": [
+          0.7856000065803528,
+          0.894349992275238,
+          0.9154999852180481,
+          0.9232000112533569,
+          0.9312499761581421
+        ],
+        "loss": [
+          0.4479157328605652,
+          0.2727096676826477,
+          0.22629450261592865,
+          0.2089478075504303,
+          0.18706880509853363
+        ],
+        "val_accuracy": [
+          0.8700000047683716,
+          0.8823999762535095,
+          0.8859999775886536,
+          0.8715999722480774,
+          0.8748000264167786
+        ],
+        "val_loss": [
+          0.3227349817752838,
+          0.2943347990512848,
+          0.2937788963317871,
+          0.323027104139328,
+          0.32420971989631653
+        ]
+      },
+      "best_epoch": 3,
+      "best_val_accuracy": 0.8859999775886536,
+      "test": {
+        "loss": 0.32749954073388826,
+        "accuracy": 0.86648,
+        "precision": 0.8686624818928054,
+        "recall": 0.86352,
+        "f1": 0.8660836074781353,
+        "roc_auc": 0.9384082079999999,
+        "confusion_matrix": [
+          [
+            10868,
+            1632
+          ],
+          [
+            1706,
+            10794
+          ]
+        ]
+      },
+      "finished_at": "2026-11-02T22:44:39.800169+00:00"
+    },
+    {
+      "name": "lstm_bs256",
+      "arch": "lstm",
+      "params": {
+        "name": "lstm_bs256",
+        "arch": "lstm",
+        "maxlen": 200,
+        "emb_dim": 64,
+        "units": 64,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 256,
+        "epochs": 5,
+        "recurrent_initializer": "orthogonal",
+        "bidirectional": false
+      },
+      "trainable_params": 673089,
+      "seconds": 86.57,
+      "history": {
+        "accuracy": [
+          0.7459499835968018,
+          0.8873000144958496,
+          0.9143499732017517,
+          0.911899983882904,
+          0.9293500185012817
+        ],
+        "loss": [
+          0.5057952404022217,
+          0.2805412709712982,
+          0.2282557338476181,
+          0.22720420360565186,
+          0.18687158823013306
+        ],
+        "val_accuracy": [
+          0.8482000231742859,
+          0.879800021648407,
+          0.847599983215332,
+          0.8870000243186951,
+          0.8754000067710876
+        ],
+        "val_loss": [
+          0.360775351524353,
+          0.30705785751342773,
+          0.3513193130493164,
+          0.30568256974220276,
+          0.32460907101631165
+        ]
+      },
+      "best_epoch": 4,
+      "best_val_accuracy": 0.8870000243186951,
+      "test": {
+        "loss": 0.3384613459941745,
+        "accuracy": 0.8678,
+        "precision": 0.8649099134851972,
+        "recall": 0.87176,
+        "f1": 0.8683214470696043,
+        "roc_auc": 0.941841184,
+        "confusion_matrix": [
+          [
+            10798,
+            1702
+          ],
+          [
+            1603,
+            10897
+          ]
+        ]
+      },
+      "finished_at": "2026-11-02T22:46:11.689105+00:00"
+    },
+    {
+      "name": "simple_rnn_glorot",
+      "arch": "rnn",
+      "params": {
+        "name": "simple_rnn_glorot",
+        "arch": "rnn",
+        "maxlen": 200,
+        "emb_dim": 64,
+        "units": 64,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 128,
+        "epochs": 5,
+        "recurrent_initializer": "glorot_uniform",
+        "bidirectional": false
+      },
+      "trainable_params": 648321,
+      "seconds": 38.65,
+      "history": {
+        "accuracy": [
+          0.6486499905586243,
+          0.692550003528595,
+          0.7749000191688538,
+          0.8612499833106995,
+          0.9216499924659729
+        ],
+        "loss": [
+          0.6274712085723877,
+          0.5988612174987793,
+          0.4853433072566986,
+          0.33052873611450195,
+          0.20864535868167877
+        ],
+        "val_accuracy": [
+          0.6312000155448914,
+          0.7698000073432922,
+          0.7820000052452087,
+          0.8198000192642212,
+          0.8083999752998352
+        ],
+        "val_loss": [
+          0.7889541387557983,
+          0.4872165024280548,
+          0.46913769841194153,
+          0.4169450104236603,
+          0.4669928252696991
+        ]
+      },
+      "best_epoch": 4,
+      "best_val_accuracy": 0.8198000192642212,
+      "test": {
+        "loss": 0.43473705098769627,
+        "accuracy": 0.81364,
+        "precision": 0.8261918628837673,
+        "recall": 0.7944,
+        "f1": 0.8099840939679432,
+        "roc_auc": 0.8843268256,
+        "confusion_matrix": [
+          [
+            10411,
+            2089
+          ],
+          [
+            2570,
+            9930
+          ]
+        ]
+      },
+      "finished_at": "2026-11-02T22:46:52.871395+00:00"
+    }
+  ],
+  "errors": {
+    "model": "lstm_bs256",
+    "counts": {
+      "test": 25000,
+      "false_positives": 1702,
+      "false_negatives": 1603,
+      "rnn_miss_lstm_hit": 2829
+    },
+    "false_positives": [
+      {
+        "index": 10596,
+        "true_label": 0,
+        "true_label_ru": "отрицательный",
+        "probability_positive": 0.9985582232475281,
+        "tokens": 200,
+        "text": "the main lead kent is wonderful the cinematography and direction excellent and the script hugely entertaining and thought provoking with some nice set ups and witty dialogue the ending was a bit sudden with no conclusion given to characters and events once the finale came to its gripping end but perhaps that's what the filmmakers were going for it certainly did make the movie more unsettling i did like the fact that the main character never came to terms with his mother on screen it leaves you wondering whether or not he ever will as in real life sometimes these things are never settled this was a good choice to leave it <OOV> rather than <OOV> <OOV> it up taut and suspenseful throughout strange fruit is a hugely ambitious debut and i have high hopes for what the writer director kyle will <OOV> next he and his colleagues are a talent worth watching i hope strange fruit gets a wider relea",
+        "note": "Ошибка уверенная: вероятность далеко от порога. В отрицательном отзыве есть положительные слова. Так выглядит сарказм, пересказ чужого восторга или контраст «начало хорошее, конец нет». В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост."
+      },
+      {
+        "index": 11971,
+        "true_label": 0,
+        "true_label_ru": "отрицательный",
+        "probability_positive": 0.9979179501533508,
+        "tokens": 200,
+        "text": "roughly and brought to our screens phillip alan mrs jones vienna then in 1980 the film version hit the cinemas now when it did sadly richard beckinsale had passed away was replaced by only when i laugh actor chris i myself felt this gave the film a different feel i would have preferred if it wasn't shot as richard was a key character thats like having the <OOV> film without or <OOV> the film did have some classics moments definitely but it felt a bit de <OOV> <OOV> many parts were seen before in the tv series now if you saw the movie first rather than the series you would get a different feeling about it then the series fan saying that leonard is definitely on top form and makes the movie just like in the tv series the film has recently had a new <OOV> of life on dvd and is usually on <OOV> over a quiet weekend it is a cracking good film but for fans you may feel that <OOV> seen it simil",
+        "note": "Ошибка уверенная: вероятность далеко от порога. В отрицательном отзыве есть положительные слова. Так выглядит сарказм, пересказ чужого восторга или контраст «начало хорошее, конец нет». В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост."
+      },
+      {
+        "index": 7874,
+        "true_label": 0,
+        "true_label_ru": "отрицательный",
+        "probability_positive": 0.9971368312835693,
+        "tokens": 82,
+        "text": "this movie was pure genius john waters is brilliant it is hilarious and i am not sick of it even after seeing it about 20 times since i bought it a few months ago the acting is great although <OOV> lake could have been better and johnny <OOV> is magnificent he is such a beautiful man and a very talented actor and seeing most of <OOV> movies this is probably my favorite i give it 9 5 10 rent it today",
+        "note": "Ошибка уверенная: вероятность далеко от порога. В отрицательном отзыве есть положительные слова. Так выглядит сарказм, пересказ чужого восторга или контраст «начало хорошее, конец нет». В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга."
+      },
+      {
+        "index": 11913,
+        "true_label": 0,
+        "true_label_ru": "отрицательный",
+        "probability_positive": 0.5000070333480835,
+        "tokens": 153,
+        "text": "i didn't like watching <OOV> compared to other star <OOV> even enterprise but i didn't like <OOV> 5 and now i know why they are the same show i just read the old news that paramount stole the idea from the creator of <OOV> 5 but they chose not to sue for a reason i don't know or care but seeing as a star trek series is based off another even <OOV> show is just to much to bare now i will <OOV> anyone who even mentions the <OOV> when talking about the series original <OOV> and voyager are my favorites in that order before i didn't understand why everyone thinks <OOV> is great and i didn't but know i know it's also because the captain has a real anger problem and i hate people that act cool but freak out out of no where and he seems to on every episode",
+        "note": "Вероятность рядом с порогом 0.5, решение неустойчивое. В отрицательном отзыве есть положительные слова. Так выглядит сарказм, пересказ чужого восторга или контраст «начало хорошее, конец нет». В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга."
+      },
+      {
+        "index": 8212,
+        "true_label": 0,
+        "true_label_ru": "отрицательный",
+        "probability_positive": 0.5004044771194458,
+        "tokens": 135,
+        "text": "my <OOV> childhood memories have kept the echo of the cult <OOV> of in the french 60's so i was eager to see the big screen adaptation i should have kept my money and gone for a <OOV> in the <OOV> the idea of the scenario is still very apt and interesting the of le <OOV> but the adaptation is ridiculous the dialogues hesitate <OOV> between french irony and serious american business without achieving neither but not without sounding <OOV> acting leaves somehow to be desired and special effects are <OOV> compared to what one could expect low budget what is left of all that not much outside a few good shots of paris which is seldom a disappointment was worth more than that",
+        "note": "Вероятность рядом с порогом 0.5, решение неустойчивое. В отрицательном отзыве есть положительные слова. Так выглядит сарказм, пересказ чужого восторга или контраст «начало хорошее, конец нет». В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга."
+      },
+      {
+        "index": 2221,
+        "true_label": 0,
+        "true_label_ru": "отрицательный",
+        "probability_positive": 0.9948916435241699,
+        "tokens": 200,
+        "text": "you keep in mind that the production of this movie was a <OOV> <OOV> and not intended as a serious release it is actually surprising how not absolutely horrible it is i even liked the theme music and if ever a flick cried out for a treatment by joel or mike and the mst3k <OOV> this is it watch this with a bunch of smart ass wise <OOV> and you're in for a good time have a <OOV> <OOV> up some large <OOV> and enjoy of course <OOV> a copy requires buying a <OOV> or <OOV> it as but if you're here on the imdb then you're most likely <OOV> enough to do so good luck and look for my favorite part where dr doom informs the <OOV> that they have 12 hours to <OOV> with his wishes and he actually gestures the number 12 with his finger while doing so it's like evil <OOV> street <OOV> boy and of course mrs storm <OOV> just look at you the four is just so heartwarming you'll laugh you'll cry so if you lo",
+        "note": "Ошибка уверенная: вероятность далеко от порога. В отрицательном отзыве есть положительные слова. Так выглядит сарказм, пересказ чужого восторга или контраст «начало хорошее, конец нет». В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост."
+      }
+    ],
+    "false_negatives": [
+      {
+        "index": 10184,
+        "true_label": 1,
+        "true_label_ru": "положительный",
+        "probability_positive": 0.005584674421697855,
+        "tokens": 159,
+        "text": "the curse of monkey island released <OOV> 6 years after the success of monkey island 2 you would think with monkey island <OOV> <OOV> ending that it would finish monkey island once and for all but it all turned out to be a trick to lure into <OOV> but enough about that the whole <OOV> of this is that monkey island has returned and the voices are just <OOV> if were to make a movie cartoon of monkey island this would probably be what it would look like and sound like it's plot is real good and everything about it is just awesome if you haven't heard about the monkey island series buy the monkey island <OOV> or the monkey island <OOV> pack and play through all the games starting with the secret of monkey island then monkey island 2 and the curse of monkey island monkey island 4 was real good but this one tops them all",
+        "note": "Ошибка уверенная: вероятность далеко от порога. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга."
+      },
+      {
+        "index": 12612,
+        "true_label": 1,
+        "true_label_ru": "положительный",
+        "probability_positive": 0.006169409956783056,
+        "tokens": 127,
+        "text": "black <OOV> can't be there's a documentary dark end of the street about s f street <OOV> and b t abuse not bad quite heavy in wasted there's this stuff that looks like coke but should be something else no big deal black <OOV> can't be there's a documentary dark end of the street about s f street <OOV> and b t abuse not bad quite heavy in wasted there's this stuff that looks like coke but should be something else no big deal black <OOV> can't be there's a documentary dark end of the street about s f street <OOV> and b t abuse not bad quite heavy in wasted there's this stuff that looks like coke but should be something else no big deal",
+        "note": "Ошибка уверенная: вероятность далеко от порога. В положительном отзыве есть отрицательная лексика: оговорка, сравнение с плохим фильмом или мрачный сюжет, который модель принимает за оценку. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга."
+      },
+      {
+        "index": 22250,
+        "true_label": 1,
+        "true_label_ru": "положительный",
+        "probability_positive": 0.006283794529736042,
+        "tokens": 178,
+        "text": "my sisters and my cousin female forced me to see this chick movie its not the kind of movie i would prefer to see but it really wasn't that bad i wouldn't want to see this movie but after watching it i couldn't say it was bad just not my kind of film it was very accurate in acting out what woman really talk about and do in certain situations as a guy i wasn't too amused by the jokes but man the women sure were they related to the movie and yeah it was funny to see themselves on the big screen oh em gee i do that to haha i've never seen the original nor would i care to if you are a girl this is a must see but maybe girls would say this movie sucked probably i don't see a 13 year old going wow i remember going threw that when i was 30 no man would have this in there collection but i can't say it was horrible so <OOV>",
+        "note": "Ошибка уверенная: вероятность далеко от порога. В положительном отзыве есть отрицательная лексика: оговорка, сравнение с плохим фильмом или мрачный сюжет, который модель принимает за оценку. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост."
+      },
+      {
+        "index": 19219,
+        "true_label": 1,
+        "true_label_ru": "положительный",
+        "probability_positive": 0.4995057284832001,
+        "tokens": 200,
+        "text": "in a godzilla suit running rampant across an entire model of mark <OOV> barely recognizable as rather unhinged pops 's <OOV> <OOV> being chased by deranged <OOV> <OOV> wishing to perform first aid george a victim of toxic <OOV> bruce <OOV> nutty uncle <OOV> increasing insanity every time he tries to better his chances to win 1 million dollars from a radio show and the wonderful <OOV> bird as <OOV> grandma who actually bills the group after a meal jeremy <OOV> as you guessed it a <OOV> jerk who associates with teddy and causes trouble for <OOV> and his <OOV> the <OOV> <OOV> foster as cookie girl who attempts to make out with <OOV> while he <OOV> a <OOV> with his father and the one and only william <OOV> as old man who will not reward his son and <OOV> an inheritance if they lose the <OOV> boat race <OOV> moore is cute but this is <OOV> vehicle though <OOV> and <OOV> steal most of the scen",
+        "note": "Вероятность рядом с порогом 0.5, решение неустойчивое. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост."
+      },
+      {
+        "index": 9667,
+        "true_label": 1,
+        "true_label_ru": "положительный",
+        "probability_positive": 0.49885043501853943,
+        "tokens": 191,
+        "text": "i saw this movie when it first came out patty didn't want to be separated from her siblings however the juvenile justice system don't care when patty looked at the case file the judge sent her to a juvenile <OOV> facility he claimed she <OOV> the rules of <OOV> by looking at private files she just wanted her family together i couldn't blame her the parents were not even fit parents one of the smaller children had to have a <OOV> the father stopped and let them off he drove off him and left the children stranded at the service station patty had to take authority to protect them since she was the oldest they were placed in foster homes the good part is that the social worker got them back as a family the head social worker kept telling him to butt out and not <OOV> he was power crazy he was the one who had patty placed in the juvenile facility why didn't they go after the father who was re",
+        "note": "Вероятность рядом с порогом 0.5, решение неустойчивое. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост."
+      },
+      {
+        "index": 10775,
+        "true_label": 1,
+        "true_label_ru": "положительный",
+        "probability_positive": 0.006696335040032864,
+        "tokens": 200,
+        "text": "his performance doesn't imitate the quiet stoic <OOV> of the original movie all i can say is blame because is the one who both in the moon novel and now the miniseries turned <OOV> from socially inept awkward but natural leader into some <OOV> character whose lines are just dull and whose character motivations are only clear if you've seen them portrayed far more adequately in the sequel still it's the cast that <OOV> in moon to the degree that i left the miniseries with that same feeling of melancholy i felt watching the original <OOV> <OOV> this time because i realized it's probably the last time we'll see these characters appear on screen for a long long time to come and quite honestly this cast could have done so well in a well <OOV> full blown network tv series all in all aside from wasted opportunities with the cast the biggest travesty is that the original <OOV> <OOV> novel contai",
+        "note": "Ошибка уверенная: вероятность далеко от порога. В положительном отзыве есть отрицательная лексика: оговорка, сравнение с плохим фильмом или мрачный сюжет, который модель принимает за оценку. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост."
+      }
+    ],
+    "rnn_miss_lstm_hit": [
+      {
+        "index": 4373,
+        "true_label": 1,
+        "true_label_ru": "положительный",
+        "probability_positive": 0.768807053565979,
+        "tokens": 200,
+        "text": "film itself overall is to use the phrase everyone else does and it's very reminiscent of films like life of brian appearances from <OOV> and edward were welcome but <OOV> <OOV> line hello <OOV> <OOV> me up more than anything said by them <OOV> probably my favourite <OOV> character after <OOV> and edward it's got quite a poignant ending with one of the main character being killed off and i can only hope this is not the last on screen <OOV> venture with <OOV> mentioning the possibility of another series or film i'm now very excited this is a film i will see again partly because the <OOV> died towards the end leaving out 10 minutes or so of the film but mainly because it's inventive and hilarious i'm not really bothered if it's not as good as the tv series because i loved it one thing though if you've never seen the league you'll still love it but dave knows what you'll think about the peop",
+        "note": "LSTM отвечает верно с вероятностью 0.77, SimpleRNN — 0.00. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост.",
+        "probabilities": {
+          "simple_rnn": 0.003305834485217929,
+          "lstm": 0.768807053565979
+        }
+      },
+      {
+        "index": 10700,
+        "true_label": 0,
+        "true_label_ru": "отрицательный",
+        "probability_positive": 0.2645898163318634,
+        "tokens": 82,
+        "text": "this movie is one big stereotype the acting except <OOV> harrison is awful and the horrid script only make things worse i must agree with another review that the local characters sound ridiculous as a matter of fact so do the <OOV> characters 3 stars out of 10 for 1 <OOV> 2 harrison 3 surf scenes 1 2 out of watch <OOV> summer and or beyond paradise for hawaii done right especially <OOV> which i found to be entertaining and brilliant",
+        "note": "LSTM отвечает верно с вероятностью 0.26, SimpleRNN — 0.99. В отрицательном отзыве есть положительные слова. Так выглядит сарказм, пересказ чужого восторга или контраст «начало хорошее, конец нет».",
+        "probabilities": {
+          "simple_rnn": 0.9945065379142761,
+          "lstm": 0.2645898163318634
+        }
+      },
+      {
+        "index": 3183,
+        "true_label": 0,
+        "true_label_ru": "отрицательный",
+        "probability_positive": 0.29562076926231384,
+        "tokens": 200,
+        "text": "on us and goodbye norma jean the <OOV> <OOV> horror is a <OOV> to say the least <OOV> the fact that <OOV> <OOV> is extremely long and narrow larry filmed this <OOV> on a wide and round california lake early on the film boasts some dazzling for the budget underwater photography and creates some atmosphere in spite of itself then it <OOV> into <OOV> dialogue <OOV> by no name actors with <OOV> scottish accents not to mention a soundtrack that will do nothing for the much <OOV> <OOV> at one point <OOV> sing you take the high road i'll take the low road just to throw in one more scottish cliche if scottish people ever decide to jump on the political correctness <OOV> they'll sue larry <OOV> over this film his <OOV> notwithstanding the monster looks like a giant <OOV> <OOV> puppet and it makes the dragon in cecil look terrifying by comparison in one unforgettable scene takes to land and to <OO",
+        "note": "LSTM отвечает верно с вероятностью 0.30, SimpleRNN — 0.99. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост.",
+        "probabilities": {
+          "simple_rnn": 0.9927190542221069,
+          "lstm": 0.29562076926231384
+        }
+      },
+      {
+        "index": 13141,
+        "true_label": 1,
+        "true_label_ru": "положительный",
+        "probability_positive": 0.8844010829925537,
+        "tokens": 195,
+        "text": "and there are not many in cinema history <OOV> seems to be a bit of a hope hope in mankind and in life but to say only that may be naive <OOV> could find the right way to tell the story of that <OOV> judge and the but wise model perhaps that old and disappointing love affair will not be repeated there's the new couple with the young judge after the accident but what to say about this master of the camera you can't miss a second of the movie because you have to watch every and each one of those faces <OOV> loved human beings and that is quite evident in the way the camera treats the actors ms <OOV> and mr are perfect it's not only this movie but the downbeat <OOV> shall not kill and a story about love that may you think about contemporary cinema as a way of expressing an <OOV> point of view pity american public the average one could not see these films at least they are not in the <OOV> <",
+        "note": "Обе сети уверены и смотрят в разные стороны: SimpleRNN 0.01, LSTM 0.88. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост.",
+        "probabilities": {
+          "simple_rnn": 0.008464467711746693,
+          "lstm": 0.8844010829925537
+        }
+      },
+      {
+        "index": 6401,
+        "true_label": 0,
+        "true_label_ru": "отрицательный",
+        "probability_positive": 0.18949519097805023,
+        "tokens": 200,
+        "text": "explanation that they were not on the list of those to be killed as though every other innocent <OOV> he shot was i have always used independence day as the hallmark of a truly awful film us president jet plane and beats off aliens ha ha and this effort runs it close for such an implausible film angels and demons contains a remarkable number of predictable incidents who didn't laugh <OOV> when the assassin went to get his reward in the <OOV> i felt like shouting you are going to be blown up who didn't know that the heroine was going to find a body in the lab who didn't spot the baddie technically also the film was awful the dialogue was more often <OOV> than clear while the races across rome to the next church were accompanied by <OOV> music moreover many scenes looked like mud the one redeeming feature was the shots of rome and what looked like the <OOV> an achievement because i am sure",
+        "note": "LSTM отвечает верно с вероятностью 0.19, SimpleRNN — 0.99. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга. Отзыв длинный: начало обрезано до maxlen, сеть видит только хвост.",
+        "probabilities": {
+          "simple_rnn": 0.9913669228553772,
+          "lstm": 0.18949519097805023
+        }
+      },
+      {
+        "index": 23457,
+        "true_label": 0,
+        "true_label_ru": "отрицательный",
+        "probability_positive": 0.11275468021631241,
+        "tokens": 102,
+        "text": "very simply they are all the <OOV> episodes and not the original uncut <OOV> nbc episodes it is not the complete first season all <OOV> are edited to <OOV> to 21 00 for <OOV> meaning jokes are cut an extra commercial fade is included all of the harvey <OOV> <OOV> are not here very poorly done shame on a series i've been waiting for if you're a true die hard mama fan don't buy this and go to http com web main help <OOV> service and send them comments on why we're unhappy on this butcher job to a classic sitcom",
+        "note": "Обе сети уверены и смотрят в разные стороны: SimpleRNN 0.99, LSTM 0.11. В тексте есть отрицание. Частица и слово, к которому она относится, могут стоять далеко друг от друга.",
+        "probabilities": {
+          "simple_rnn": 0.9902987480163574,
+          "lstm": 0.11275468021631241
+        }
+      }
+    ]
+  },
+  "vanishing": {
+    "steps": 80,
+    "vanilla_at_end": 5.757057653668303e-31,
+    "lstm_path_at_end": 0.016515374385013576,
+    "tanh_deriv_mean": 0.45807566382963466
+  },
+  "finished_at": "2026-11-02T22:53:34.145881+00:00"
+}

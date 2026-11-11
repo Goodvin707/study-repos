@@ -1,0 +1,5 @@
+пара,ARI
+K-means и Ward,0.8529841218194189
+K-means и GMM diag,0.8804796028577088
+Ward и GMM diag,0.8021198643507533
+K-means и DBSCAN (шум DBSCAN исключён из пары),0.5348837209302325

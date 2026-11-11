@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f3efe6;
+  --ink: #1c1915;
+  --muted: #5e584e;
+  --line: #ddd4c4;
+  --rust: #9a3412;
+  --pine: #3f6212;
+  --card: #faf7f1;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-rust: var(--rust);
+  --color-pine: var(--pine);
+  --color-card: var(--card);
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans), "Liberation Sans", "DejaVu Sans", sans-serif;
+}
+
+h1, h2, h3, .serif {
+  font-family: var(--font-serif), "Liberation Serif", "DejaVu Serif", serif;
+}

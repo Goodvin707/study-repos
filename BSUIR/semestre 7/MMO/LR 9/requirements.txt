@@ -1,0 +1,7 @@
+tensorflow-cpu==2.21.0
+keras==3.15.1
+numpy==2.5.4
+scikit-learn==1.9.1
+matplotlib==3.11.2
+fastapi==0.162.0
+uvicorn==0.54.0

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+data/
+artifacts/checkpoints/
+artifacts/run.log
+site/node_modules/
+site/.next/
+site/dist/
+.DS_Store
