@@ -1,5 +1,3 @@
-### Structuring still in proggres...
-
 # Topological structure of this repository.
 
 ## BSUIR semesters
